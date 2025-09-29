@@ -1,0 +1,23 @@
+{
+    "name": "yourco/dhl-retailcrm",
+    "description": "RetailCRM \u2194 DHL XML v10 integration skeleton",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "guzzlehttp/guzzle": "^7.8",
+        "vlucas/phpdotenv": "^5.6",
+        "retailcrm/api-client-php": "^6.15",
+        "php-http/guzzle7-adapter": "^1.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "php-http/discovery": true,
+            "civicrm/composer-compile-plugin": true
+        }
+    }
+}

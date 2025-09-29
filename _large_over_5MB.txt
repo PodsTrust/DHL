@@ -1,0 +1,5 @@
+dhl-retailcrm 3/admin-ui/node_modules/@esbuild/darwin-x64/bin/esbuild
+dhl-retailcrm 3/admin-ui/node_modules/@esbuild/win32-x64/esbuild.exe
+dhl-retailcrm 3/admin-ui/node_modules/esbuild/bin/esbuild
+dhl-retailcrm 3/admin-ui/node_modules/typescript/lib/_tsc.js
+dhl-retailcrm 3/admin-ui/node_modules/typescript/lib/typescript.js

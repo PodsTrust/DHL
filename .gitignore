@@ -1,0 +1,56 @@
+# OS / редакторы
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Архивы/дампы
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# Кэш и покрытия
+.cache/
+coverage/
+htmlcov/
+*.coverage
+dist/
+build/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+.parcel-cache/
+.next/
+.nuxt/
+.vite/
+.turbo/
+.eslintcache
+dist/
+build/
+
+# PHP / Composer
+vendor/
+
+# Секреты/переменные окружения
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.keystore
+*.jks

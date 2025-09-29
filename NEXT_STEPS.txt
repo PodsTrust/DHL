@@ -1,0 +1,37 @@
+Рекомендованные шаги для GitHub (проект: PHP/Composer, type=project, в архиве уже есть папка .git):
+
+Вариант A — сохранить историю из архива (.git уже есть):
+1) Распакуй архив и перейди в папку проекта:
+   cd "<путь_к_папке>/dhl-retailcrm 3"
+
+2) Убедись, что секреты не попадут в репозиторий:
+   - Файл .env и любые ключи уже игнорируются в .gitignore.
+   - Если .env или другие секреты когда-либо были закоммичены раньше, исключи из индекса:
+       git rm --cached .env || true
+       git commit -m "Stop tracking .env"
+     (Если секреты попадали в историю, ротируй их и при необходимости перепиши историю: git filter-repo)
+
+3) Добавь удалённый репозиторий и отправь коммиты и теги:
+   git remote add origin https://github.com/<твое_имя>/dhl-retailcrm.git
+   git branch -M main
+   git push -u origin --all
+   git push -u origin --tags
+
+Вариант B — начать с «чистого» репозитория (без сохранения истории из архива):
+1) Удали папку .git и инициализируй репозиторий заново:
+   rm -rf .git
+   git init
+   git add .
+   git commit -m "Первый коммит"
+
+2) Создай пустой репозиторий на GitHub и привяжи его:
+   git branch -M main
+   git remote add origin https://github.com/<твое_имя>/dhl-retailcrm.git
+   git push -u origin main
+
+Примечания:
+- Поскольку composer.json -> type = project, файл composer.lock обычно ДОЛЖЕН храниться в репозитории. Я обновил .gitignore, чтобы НЕ игнорировать composer.lock.
+- Перед первым пушем проверь, что .env НЕ отслеживается:
+    git status -- .env
+- Если имя папки содержит пробелы (например, "dhl-retailcrm 3"), можно переименовать её:
+    mv "dhl-retailcrm 3" dhl-retailcrm

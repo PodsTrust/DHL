@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<res:ErrorResponse xmlns:res="http://www.dhl.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.dhl.com err-res.xsd">
+    <Response>
+        <ServiceHeader>
+            <MessageTime>2025-08-18T13:38:31.097+00:00</MessageTime>
+            <MessageReference>1234567890123456789012345678901</MessageReference>
+            <SiteID>gbcapitanKZ</SiteID>
+        </ServiceHeader>
+        <Status>
+            <ActionStatus>Error</ActionStatus>
+            <Condition>
+                <ConditionCode>111</ConditionCode>
+                <ConditionData>Error in parsing request XML:Error: cvc-complex-type.2.4.a: Invalid content was found starting with element 'NumberOfPieces'. One of '{WeightUnit}' is expected. at line 1, column 1055</ConditionData>
+            </Condition>
+        </Status>
+    </Response></res:ErrorResponse>
+<!-- ServiceInvocationId:20250818133831_2f1b_46467680-5ed5-4e61-95bb-e55968b5e07c -->
